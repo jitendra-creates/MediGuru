@@ -1,0 +1,11 @@
+{
+  "name": "Medi Guru - AI Health Companion",
+  "short_name": "Medi Guru",
+  "description": "Your Personal AI Health Companion",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#071b2b",
+  "theme_color": "#0b8f95",
+  "orientation": "portrait"
+}
