@@ -10,3 +10,11 @@ dist/
 coverage/
 
 npm-debug.log*
+/uploads/MediGuru-code.zip
+
+# Local project archive
+MediGuru-code.zip
+
+# Private medical reports
+/uploads/
+uploads/

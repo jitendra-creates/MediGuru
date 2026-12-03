@@ -1,4 +1,4 @@
-const CACHE_NAME = "mediguru-v1";
+const CACHE_NAME = "mediguru-v3-auth-ui";
 
 const STATIC_FILES = [
   "/",
