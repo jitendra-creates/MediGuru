@@ -10,7 +10,7 @@ The goal is to make medical information easier to understand while encouraging u
 - **AI Medical Report Analysis:** Upload medical reports and receive easy-to-understand explanations.
 - **Hindi & English Support:** Understand report findings in simple Hindi or English.
 - **Parameter Interpretation:** View extracted values with low, normal, high, or unknown status.
-- **Health Indicators:** Highlights possible health indicators only when relevant evidence is found in the report.
+- **Health Indicators:** Highlights possible health indicators when relevant evidence is found in the report.
 - **Precautions & Warnings:** Provides general precautions and highlights important warnings.
 - **Specialist Suggestions:** Shows a suggested medical specialist based on the report analysis.
 - **User Authentication:** Register and sign in using email/password or Google.
@@ -37,6 +37,7 @@ MediGuru/
 │   └── assets/
 ├── scripts/
 ├── src/
+│   ├── config/
 │   ├── middleware/
 │   ├── models/
 │   ├── routes/
@@ -65,7 +66,7 @@ npm install
 
 ### 3. Configure environment variables
 
-Create a `.env` file in the project root and add:
+Create a `.env` file in the project root and add the following variables:
 
 ```env
 PORT=5050
@@ -78,9 +79,9 @@ GEMINI_API_KEY=your_gemini_api_key
 GEMINI_MODEL=gemini-3.5-flash-lite
 ```
 
-Replace the placeholder values with your own API credentials.
+Replace the placeholder values with your own credentials.
 
-**Important:** Never upload your real `.env` file or API keys to GitHub.
+**Important:** Never upload your real `.env` file or API keys to GitHub. The `.env.example` file contains placeholders for reference.
 
 ### 4. Start the application
 
@@ -98,7 +99,9 @@ npm start
 
 Open your browser at:
 
+```text
 http://localhost:5050
+```
 
 ## 🔐 Authentication Setup
 
